@@ -1,17 +1,71 @@
-## Hello, I'm Sabin Khanal.
-I am a passionate tech enthusiast From Kathmandu,Nepal .
-My current interest includes NodeJS, VueJS & Flutter.
+# Hi, I'm Sabin Khanal 👋
 
-## My Tech Stack
+### Software Engineer · Product Builder · Systems Enthusiast
 
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Vue.js](https://img.shields.io/badge/vuejs-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D)
-![AdonisJS](https://img.shields.io/badge/adonisjs-%23220052.svg?style=for-the-badge&logo=adonisjs&logoColor=white)
-![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
-![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
-![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101)
+I'm a software engineer from Kathmandu, Nepal, interested in building reliable software, developer tools, and high-performance systems.
 
-## Tools I Use
-![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Xcode](https://img.shields.io/badge/Xcode-007ACC?style=for-the-badge&logo=Xcode&logoColor=white)
+I enjoy working across the software stack — from backend architecture and database internals to cross-platform applications and native systems engineering.
+
+I believe in learning by building, solving real engineering problems, and turning ideas into usable software.
+
+---
+
+### 🚀 What I'm Building
+
+**[MotionRust](https://github.com/sabine33/MotionRust)**
+
+A high-performance, native video rendering engine written in Rust. Focused on declarative video composition, animation systems, and efficient multimedia processing.
+
+**Lyrivo**
+
+An offline-first text-to-speech reader for PDFs, EPUBs, articles, and documents, built with Flutter.
+
+**Dashier**
+
+A headless administration platform designed around project-based data sources and REST APIs.
+
+---
+
+### 🛠️ Technology Stack
+
+**Languages**
+
+Rust · TypeScript · JavaScript · Dart
+
+**Backend & APIs**
+
+Node.js · REST APIs · PostgreSQL · DynamoDB
+
+**Frontend & Mobile**
+
+React · Vue.js · Flutter
+
+**Systems & Infrastructure**
+
+Docker · Linux · Git · CI/CD
+
+**Engineering Interests**
+
+- Systems programming and performance engineering
+- Database internals and query optimization
+- Multimedia processing and rendering
+- Distributed systems and backend architecture
+- Developer tooling and automation
+- Offline-first application architecture
+
+---
+
+### 📚 Beyond Coding
+
+I also enjoy exploring how complex technologies work under the hood and sharing what I learn through technical content and engineering explainers.
+
+---
+
+### 🌐 Find Me Elsewhere
+
+- Website: https://sabinkhanal.com.np
+- GitHub: https://github.com/sabine33
+
+---
+
+*Build things. Understand how they work. Make them better.*
