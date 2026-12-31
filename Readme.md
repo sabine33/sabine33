@@ -12,9 +12,9 @@ I believe in learning by building, solving real engineering problems, and turnin
 
 ### 🚀 What I'm Building
 
-**[MotionRust](https://github.com/sabine33/MotionRust)**
+**[MotionRust](https://github.com/sabine33/MotionBlood)**
 
-A high-performance, native video rendering engine written in Rust. Focused on declarative video composition, animation systems, and efficient multimedia processing.
+A high-performance, native video rendering engine written in Blood. Focused on declarative video composition, animation systems, and efficient multimedia processing.
 
 **Lyrivo**
 
